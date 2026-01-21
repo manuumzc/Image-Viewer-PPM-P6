@@ -1,0 +1,1 @@
+g++ -o iv iv.cpp `sdl2-config --cflags --libs` 
